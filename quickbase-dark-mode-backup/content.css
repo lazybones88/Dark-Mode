@@ -1,0 +1,651 @@
+/* Quickbase Dark Mode - base theme (always injected; JS toggles class) */
+html.qb-dark-mode {
+  color-scheme: dark;
+}
+
+html.qb-dark-mode,
+html.qb-dark-mode body,
+html.qb-dark-mode .qb-page,
+html.qb-dark-mode [class*="Page"],
+html.qb-dark-mode [class*="page"] {
+  background-color: #2c2f33 !important;
+  background: #2c2f33 !important;
+}
+
+html.qb-dark-mode [class*="sidebar"],
+html.qb-dark-mode [class*="Sidebar"],
+html.qb-dark-mode nav,
+html.qb-dark-mode header,
+html.qb-dark-mode [role="navigation"] {
+  background-color: #25282c !important;
+  background: #25282c !important;
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode ._2Oq_8,
+html.qb-dark-mode [class*="header"],
+html.qb-dark-mode [class*="Header"] {
+  background-color: #25282c !important;
+  background: #25282c !important;
+  border-bottom-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode input,
+html.qb-dark-mode select,
+html.qb-dark-mode textarea,
+html.qb-dark-mode [contenteditable="true"] {
+  background-color: #363a3f !important;
+  color: #e0e0e0 !important;
+  border-color: #4a4d52 !important;
+}
+
+html.qb-dark-mode input::placeholder,
+html.qb-dark-mode textarea::placeholder {
+  color: #888 !important;
+}
+
+html.qb-dark-mode a {
+  color: #00b4d8 !important;
+}
+
+html.qb-dark-mode a:hover {
+  color: #48cae4 !important;
+}
+
+/* Active/selected state – only in nav/sidebar/tabs, NOT in dashboard actions or KPIs */
+html.qb-dark-mode #side-bar-container-wrapper [class*="selected"],
+html.qb-dark-mode #side-bar-container-wrapper [class*="active"],
+html.qb-dark-mode [data-test-id="secondary-nav"] [class*="selected"],
+html.qb-dark-mode [data-test-id="secondary-nav"] [class*="active"],
+html.qb-dark-mode #pageNavBar [class*="selected"],
+html.qb-dark-mode #pageNavBar [class*="active"],
+html.qb-dark-mode #tabsContainer [class*="Selected"],
+html.qb-dark-mode #tabsLeftSideMenu [class*="Selected"],
+html.qb-dark-mode [data-test-id="dashboardTabs"] a[class*="active"],
+html.qb-dark-mode [data-test-id="dashboardTabs"] [aria-selected="true"],
+html.qb-dark-mode .dashboardTabs .active,
+html.qb-dark-mode .dashboardTabs [aria-selected="true"] {
+  background-color: #0066aa !important;
+  color: #fff !important;
+}
+
+html.qb-dark-mode table,
+html.qb-dark-mode th,
+html.qb-dark-mode td {
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode th {
+  background-color: #25282c !important;
+  color: #b0b0b0 !important;
+}
+
+html.qb-dark-mode tr:nth-child(even) {
+  background-color: #2c2f33 !important;
+}
+
+html.qb-dark-mode tr:nth-child(odd) {
+  background-color: #32363a !important;
+}
+
+html.qb-dark-mode td {
+  color: #e0e0e0 !important;
+}
+
+/* Grey buttons – only in sidebar, page nav, global nav; NOT in main content dashboard area */
+html.qb-dark-mode #side-bar-container-wrapper button:not([class*="primary"]),
+html.qb-dark-mode #side-bar-container-wrapper [role="button"]:not([class*="primary"]),
+html.qb-dark-mode [data-test-id="secondary-nav"] button:not([class*="primary"]),
+html.qb-dark-mode #pageNavBar button:not([class*="primary"]),
+html.qb-dark-mode #pageNavBarActions button:not([class*="primary"]),
+html.qb-dark-mode #global-nav-bar button:not([class*="primary"]),
+html.qb-dark-mode #tabsContainer button:not([class*="primary"]),
+html.qb-dark-mode [data-test-id="dashboardTabs"] button:not([class*="primary"]) {
+  background-color: #363a3f !important;
+  color: #e0e0e0 !important;
+  border-color: #4a4d52 !important;
+}
+
+/* Primary-style buttons – but NOT inside KPI or dashboard layout (they keep app colors) */
+html.qb-dark-mode button[class*="primary"]:not([data-test-widget-type="KPI"] *):not([data-test-id*="dashboardLayout"] *),
+html.qb-dark-mode .qb-primary,
+html.qb-dark-mode [class*="Primary"]:not([data-test-widget-type="KPI"] *):not([data-test-id*="dashboardLayout"] *) {
+  background-color: #0066aa !important;
+  color: #fff !important;
+  border-color: #0066aa !important;
+}
+
+/* Default text – inherit; but NOT inside KPI or dashboard layout (Benchmark: leave those alone) */
+html.qb-dark-mode label:not([data-test-widget-type="KPI"] *):not([data-test-id*="dashboardLayout"] *),
+html.qb-dark-mode span:not([data-test-widget-type="KPI"] *):not([data-test-id*="dashboardLayout"] *),
+html.qb-dark-mode p:not([data-test-widget-type="KPI"] *):not([data-test-id*="dashboardLayout"] *),
+html.qb-dark-mode div:not([data-test-widget-type="KPI"] *):not([data-test-id*="dashboardLayout"] *) {
+  color: inherit;
+}
+
+html.qb-dark-mode h1,
+html.qb-dark-mode h2,
+html.qb-dark-mode h3,
+html.qb-dark-mode h4 {
+  color: #f0f0f0 !important;
+}
+
+/* ========== Quickbase Remix UI – specific IDs and data-test-ids ========== */
+
+/* Global top bar (nav bar) – overrides emotion #ffffff / #07040D */
+html.qb-dark-mode #navTop,
+html.qb-dark-mode #global-nav-bar,
+html.qb-dark-mode [data-test-id="global-nav-bar"] {
+  background-color: #25282c !important;
+  background: #25282c !important;
+  border-bottom-color: #3a3d41 !important;
+  color: #e0e0e0 !important;
+}
+
+html.qb-dark-mode #global-nav-bar *,
+html.qb-dark-mode [data-test-id="global-nav-bar"] * {
+  color: inherit !important;
+}
+
+/* Sidebar container – overrides #F6F5F7 and #07040D */
+html.qb-dark-mode #side-bar-container-wrapper,
+html.qb-dark-mode [data-test-id="side-bar-container-wrapper"],
+html.qb-dark-mode [data-test-id="side-bar-container-nav-v2"] {
+  background-color: #25282c !important;
+  background: #25282c !important;
+  color: #e0e0e0 !important;
+  border-right-color: #3a3d41 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3) !important;
+}
+
+html.qb-dark-mode [data-test-id="side-bar-container-nav-v2"] *,
+html.qb-dark-mode #side-bar-container-wrapper a,
+html.qb-dark-mode #side-bar-container-wrapper .custom-link {
+  color: #e0e0e0 !important;
+}
+
+html.qb-dark-mode #side-bar-container-wrapper a:hover,
+html.qb-dark-mode [data-test-id="side-bar-container-nav-v2"] a:hover {
+  background-color: #363a3f !important;
+  color: #fff !important;
+}
+
+/* Sidebar list items (linkListItem-nav-v2 if present) and nav links */
+html.qb-dark-mode .linkListItem-nav-v2 > a,
+html.qb-dark-mode [data-test-id="side-bar-container-nav-v2"] .linkListItem-nav-v2 a {
+  color: #e0e0e0 !important;
+}
+
+html.qb-dark-mode [data-test-id="side-bar-container-nav-v2"] [class*="active"],
+html.qb-dark-mode [data-test-id="side-bar-container-nav-v2"] [aria-current="page"] {
+  background-color: #0066aa !important;
+  color: #fff !important;
+}
+
+/* Sidebar toggle/collapse button (white circle) */
+html.qb-dark-mode [data-test-id="side-bar-container-nav-v2"] [class*="css-"] [style*="background-color:white"],
+html.qb-dark-mode [data-test-id="side-bar-container-wrapper"] button[class*="css-"] {
+  background-color: #363a3f !important;
+  color: #e0e0e0 !important;
+}
+
+/* Main content area */
+html.qb-dark-mode #sbserver-content,
+html.qb-dark-mode #mainBodyDiv,
+html.qb-dark-mode #bodyTable,
+html.qb-dark-mode #mainCell {
+  background-color: #2c2f33 !important;
+  background: #2c2f33 !important;
+  color: #e0e0e0 !important;
+}
+
+/* Table settings: tabs container and left menu */
+html.qb-dark-mode #tabsContainer,
+html.qb-dark-mode #tabsLeftSideMenu,
+html.qb-dark-mode #tabContentContainer {
+  background-color: #2c2f33 !important;
+  background: #2c2f33 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode #tabsLeftSideMenu section,
+html.qb-dark-mode #tabsLeftSideMenu section header {
+  background-color: transparent !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode #tabsLeftSideMenu .FS-H2,
+html.qb-dark-mode #tabsContainer .FS-H2 {
+  color: #b0b0b0 !important;
+}
+
+/* Table settings left menu: Link Active items */
+html.qb-dark-mode #tabsLeftSideMenu .Link.Active a,
+html.qb-dark-mode #tabsContainer .Link.Active a {
+  color: #00b4d8 !important;
+}
+
+html.qb-dark-mode #tabsLeftSideMenu .Link.Active a:hover,
+html.qb-dark-mode #tabsContainer .Link.Active a:hover {
+  color: #48cae4 !important;
+  background-color: #363a3f !important;
+}
+
+html.qb-dark-mode #tabsLeftSideMenu .Link.Active.Selected,
+html.qb-dark-mode #tabsLeftSideMenu .Link.Selected,
+html.qb-dark-mode #tabsContainer .Link.Active.Selected,
+html.qb-dark-mode #tabsContainer .Link.Selected {
+  background-color: #0066aa !important;
+  color: #fff !important;
+}
+
+html.qb-dark-mode #tabsLeftSideMenu .Link.Active.Selected a,
+html.qb-dark-mode #tabsContainer .Link.Active.Selected a {
+  color: #fff !important;
+}
+
+/* Remix root and overall layout */
+html.qb-dark-mode #remixRoot {
+  background-color: #2c2f33 !important;
+}
+
+/* ========== Secondary sidebar nav (Tables list – Wells, Areas, etc.) ========== */
+html.qb-dark-mode [data-test-id="secondary-nav"],
+html.qb-dark-mode [data-test-id="secondary-nav"] *,
+html.qb-dark-mode #side-bar-container-wrapper [data-test-id="secondary-nav"],
+html.qb-dark-mode #side-bar-container-wrapper [data-test-id="secondary-nav"] * {
+  background-color: #25282c !important;
+  background: #25282c !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode [data-test-id="secondary-nav"] a:hover,
+html.qb-dark-mode [data-test-id="secondary-nav"] [role="button"]:hover {
+  background-color: #363a3f !important;
+  color: #fff !important;
+}
+
+/* Section header inside secondary nav (e.g. "Tables") */
+html.qb-dark-mode [data-test-id="secondary-nav"] #section-header,
+html.qb-dark-mode [data-test-id="secondary-nav"] [class*="section-header"] {
+  background-color: transparent !important;
+  color: #b0b0b0 !important;
+}
+
+/* Sidebar: force all emotion-style blocks inside sidebar to dark */
+html.qb-dark-mode #side-bar-container-wrapper [class^="css-"],
+html.qb-dark-mode [data-test-id="side-bar-container-nav-v2"] [class^="css-"] {
+  background-color: #25282c !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+/* ========== Page nav bar (Import/Export, Print, Customize) ========== */
+html.qb-dark-mode #pageNavBar,
+html.qb-dark-mode #pageNavBarActions,
+html.qb-dark-mode .PageNavBarActions,
+html.qb-dark-mode .PageNavBar {
+  background-color: #25282c !important;
+  background: #25282c !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode #pageNavBarActions a,
+html.qb-dark-mode #pageNavBarActions button,
+html.qb-dark-mode .PageNavBarActions a,
+html.qb-dark-mode .PageNavBarActions button,
+html.qb-dark-mode #pageNavBar .RightColumn a,
+html.qb-dark-mode #pageNavBar .RightColumn button {
+  background-color: #363a3f !important;
+  color: #e0e0e0 !important;
+  border-color: #4a4d52 !important;
+}
+
+html.qb-dark-mode #pageNavBarActions a:hover,
+html.qb-dark-mode #pageNavBarActions button:hover,
+html.qb-dark-mode .PageNavBarActions a:hover,
+html.qb-dark-mode .PageNavBarActions button:hover {
+  background-color: #4a4d52 !important;
+  color: #fff !important;
+}
+
+/* ========== Dropdowns, menus, popovers (white dropdown fix) ========== */
+html.qb-dark-mode [role="menu"],
+html.qb-dark-mode [role="listbox"],
+html.qb-dark-mode [data-radix-popper-content-wrapper],
+html.qb-dark-mode [class*="dropdown"] [role="menu"],
+html.qb-dark-mode [class*="Dropdown"] [role="menu"],
+html.qb-dark-mode [class*="popover"],
+html.qb-dark-mode [class*="Popover"],
+html.qb-dark-mode [class*="menu"]:not(nav) {
+  background-color: #25282c !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode [role="menu"] *,
+html.qb-dark-mode [role="listbox"] *,
+html.qb-dark-mode [data-radix-popper-content-wrapper] * {
+  color: inherit !important;
+}
+
+html.qb-dark-mode [role="menu"] [role="menuitem"]:hover,
+html.qb-dark-mode [role="listbox"] [role="option"]:hover {
+  background-color: #363a3f !important;
+  color: #fff !important;
+}
+
+/* ========== Global bar: app selector box, search, user avatar ========== */
+html.qb-dark-mode #global-nav-bar div[class^="css-"],
+html.qb-dark-mode #global-nav-bar button[class^="css-"],
+html.qb-dark-mode [data-test-id="global-nav-bar"] div[class^="css-"],
+html.qb-dark-mode [data-test-id="global-nav-bar"] button[class^="css-"] {
+  background-color: #363a3f !important;
+  color: #e0e0e0 !important;
+  border-color: #4a4d52 !important;
+}
+
+html.qb-dark-mode #global-nav-bar input,
+html.qb-dark-mode [data-test-id="global-nav-bar"] input {
+  background-color: #363a3f !important;
+  color: #e0e0e0 !important;
+  border-color: #4a4d52 !important;
+}
+
+html.qb-dark-mode #global-nav-bar input::placeholder {
+  color: #888 !important;
+}
+
+/* ========== Main content: info/card/action boxes (white boxes) ========== */
+html.qb-dark-mode #mainBodyDiv [class*="card"],
+html.qb-dark-mode #mainBodyDiv [class*="Card"],
+html.qb-dark-mode #mainBodyDiv [class*="info"],
+html.qb-dark-mode #mainBodyDiv [class*="Info"],
+html.qb-dark-mode #mainBodyDiv [class*="message"],
+html.qb-dark-mode #mainBodyDiv [class*="Message"],
+html.qb-dark-mode #mainBodyDiv [class*="banner"],
+html.qb-dark-mode #mainBodyDiv [class*="Banner"],
+html.qb-dark-mode #tabContentContainer [class*="card"],
+html.qb-dark-mode #tabContentContainer [class*="Card"],
+html.qb-dark-mode #tabContentContainer [class*="info"],
+html.qb-dark-mode #tabContentContainer [class*="Info"],
+html.qb-dark-mode #tabContentContainer [class*="message"],
+html.qb-dark-mode #tabContentContainer [class*="Message"],
+html.qb-dark-mode #tabContentContainer [class*="banner"],
+html.qb-dark-mode #tabContentContainer [class*="Banner"] {
+  background-color: #2c2f33 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+/* Bordered content boxes – exclude KPIs and dashboard layout (Benchmark: don’t theme those) */
+html.qb-dark-mode #mainBodyDiv div[class*="css-"]:not([data-test-widget-type="KPI"] *):not([data-test-id*="dashboardLayout"] *):not([data-test-widget-type="KPI"]),
+html.qb-dark-mode #tabContentContainer div[class*="css-"]:not([data-test-widget-type="KPI"] *):not([data-test-id*="dashboardLayout"] *) {
+  background-color: #2c2f33 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+/* Dashboard KPIs and action area – do NOT override (keep red, green, purple, blue) */
+html.qb-dark-mode #dashboardLayouts div[class*="css-"],
+html.qb-dark-mode #dashboardLayouts [class*="tile"],
+html.qb-dark-mode #dashboardLayouts [class*="Tile"],
+html.qb-dark-mode #dashboardLayouts [class*="kpi"],
+html.qb-dark-mode #dashboardLayouts [class*="Kpi"],
+html.qb-dark-mode #dashboardLayouts > div,
+html.qb-dark-mode [class*="dashboardLayouts"] div[class*="css-"],
+html.qb-dark-mode [class*="dashboardLayouts"] [class*="tile"],
+html.qb-dark-mode [class*="dashboardLayouts"] [class*="kpi"],
+html.qb-dark-mode #dashboardActions a,
+html.qb-dark-mode #dashboardActions button,
+html.qb-dark-mode #dashboardActions div[class*="css-"],
+html.qb-dark-mode #dashboardActions [class*="css-"] {
+  background-color: revert !important;
+  color: revert !important;
+  border-color: revert !important;
+}
+
+/* ========== Dashboard: tabs, filters, buttons, tiles, reports ========== */
+
+/* Dashboard tabs row (Regulated Work Orders, PM Dashboard, etc.) */
+html.qb-dark-mode [data-test-id="dashboardTabs"],
+html.qb-dark-mode .dashboardTabs,
+html.qb-dark-mode [class*="dashboardTabs"],
+html.qb-dark-mode [class*="huey-"] {
+  background-color: #25282c !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode [data-test-id="dashboardTabs"] *,
+html.qb-dark-mode .dashboardTabs *,
+html.qb-dark-mode [class*="huey-"] {
+  color: inherit !important;
+}
+
+html.qb-dark-mode [data-test-id="dashboardTabs"] a,
+html.qb-dark-mode [data-test-id="dashboardTabs"] button,
+html.qb-dark-mode .dashboardTabs a,
+html.qb-dark-mode .dashboardTabs button {
+  background-color: #363a3f !important;
+  color: #e0e0e0 !important;
+  border-color: #4a4d52 !important;
+}
+
+html.qb-dark-mode [data-test-id="dashboardTabs"] a[class*="active"],
+html.qb-dark-mode [data-test-id="dashboardTabs"] [aria-selected="true"],
+html.qb-dark-mode .dashboardTabs .active,
+html.qb-dark-mode .dashboardTabs [aria-selected="true"] {
+  background-color: #0066aa !important;
+  color: #fff !important;
+}
+
+/* Dashboard filter bar – dark bg on container and inputs only; Apply/Clear keep app colors */
+html.qb-dark-mode #dashboardToolBar,
+html.qb-dark-mode #mainBodyDiv .dashboardToolBar {
+  background-color: #2c2f33 !important;
+  border-color: #4a4d52 !important;
+}
+
+html.qb-dark-mode #dashboardToolBar *,
+html.qb-dark-mode #mainBodyDiv .dashboardToolBar * {
+  color: inherit !important;
+}
+
+html.qb-dark-mode #dashboardToolBar input,
+html.qb-dark-mode #dashboardToolBar select {
+  background-color: #363a3f !important;
+  color: #e0e0e0 !important;
+  border-color: #4a4d52 !important;
+}
+
+/* Dashboard action buttons – do NOT override (keep green, purple, blue, etc.) */
+/* No rules here so Operator Dashboard, Dig Work Dashboard, New Reg. Work Order keep their colors */
+
+/* KPI cards – do NOT override background (keep red, lime green, grey per app) */
+/* Only darken the layout wrapper; individual KPI tiles keep their colored backgrounds */
+html.qb-dark-mode #dashboardLayouts {
+  background-color: #2c2f33 !important;
+  border-color: #3a3d41 !important;
+}
+
+/* KPI/tile inner text and numbers – keep original colors (white on red, black on green, etc.) */
+html.qb-dark-mode [class*="kpi"] *,
+html.qb-dark-mode [class*="Kpi"] *,
+html.qb-dark-mode [data-test-id*="metric"] *,
+html.qb-dark-mode [class*="tile"] *,
+html.qb-dark-mode [class*="Tile"] * {
+  color: revert !important;
+}
+
+/* ========== Highcharts: SVG background (fill) + white text ========== */
+html.qb-dark-mode .highcharts-background,
+html.qb-dark-mode rect.highcharts-background {
+  fill: #0d0d0d !important;
+}
+
+html.qb-dark-mode .highcharts-root,
+html.qb-dark-mode [class*="highcharts-root"] {
+  background-color: #0d0d0d !important;
+}
+
+html.qb-dark-mode .highcharts-axis-labels text,
+html.qb-dark-mode .highcharts-title,
+html.qb-dark-mode .highcharts-subtitle,
+html.qb-dark-mode .highcharts-data-labels text,
+html.qb-dark-mode .highcharts-legend-item text,
+html.qb-dark-mode [class*="highcharts"] text {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html.qb-dark-mode .highcharts-grid-line,
+html.qb-dark-mode .highcharts-axis-line {
+  stroke: #4a4d52 !important;
+}
+
+html.qb-dark-mode [class*="highcharts"],
+html.qb-dark-mode #mainBodyDiv [id*="highcharts"] {
+  background-color: #0d0d0d !important;
+}
+
+/* ========== Charts: black background, white text (bars keep original colors) ========== */
+html.qb-dark-mode [class*="report"],
+html.qb-dark-mode [class*="Report"],
+html.qb-dark-mode [class*="chart"],
+html.qb-dark-mode [class*="Chart"],
+html.qb-dark-mode [class*="legend"],
+html.qb-dark-mode [class*="Legend"],
+html.qb-dark-mode [data-test-id*="report"],
+html.qb-dark-mode [data-test-id*="chart"] {
+  background-color: #0d0d0d !important;
+  color: #ffffff !important;
+  border-color: #3a3d41 !important;
+}
+
+html.qb-dark-mode [class*="report"] *,
+html.qb-dark-mode [class*="Report"] *,
+html.qb-dark-mode [class*="chart"] *,
+html.qb-dark-mode [class*="Chart"] *,
+html.qb-dark-mode [class*="legend"] *,
+html.qb-dark-mode [class*="Legend"] * {
+  color: #ffffff !important;
+}
+
+/* Chart SVG: black background; axis/labels white (fill used in SVG text) */
+html.qb-dark-mode [class*="chart"] svg,
+html.qb-dark-mode [class*="Chart"] svg {
+  background-color: #0d0d0d !important;
+}
+
+html.qb-dark-mode [class*="chart"] svg text,
+html.qb-dark-mode [class*="Chart"] svg text {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html.qb-dark-mode [class*="chart"] [class*="axis"] text,
+html.qb-dark-mode [class*="Chart"] [class*="axis"] text,
+html.qb-dark-mode [class*="legend"] text,
+html.qb-dark-mode [class*="Legend"] text {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+}
+
+/* Legend labels (often spans/divs, not SVG) */
+html.qb-dark-mode [class*="legend"] span,
+html.qb-dark-mode [class*="legend"] div,
+html.qb-dark-mode [class*="Legend"] span,
+html.qb-dark-mode [class*="Legend"] div {
+  color: #ffffff !important;
+}
+
+/* Report tables (e.g. Upcoming Tasks) – dark gray, white text */
+html.qb-dark-mode [class*="report"] table,
+html.qb-dark-mode [class*="Report"] table,
+html.qb-dark-mode [class*="report"] th,
+html.qb-dark-mode [class*="Report"] th,
+html.qb-dark-mode [class*="report"] td,
+html.qb-dark-mode [class*="Report"] td {
+  background-color: #2c2f33 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3d41 !important;
+}
+
+/* Executive dashboard / Huey dashboard wrapper */
+html.qb-dark-mode .executiveDashboardsAppShell,
+html.qb-dark-mode [class*="executiveDashboard"],
+html.qb-dark-mode [class*="ExecutiveDashboard"] {
+  background-color: #2c2f33 !important;
+  color: #e0e0e0 !important;
+}
+
+html.qb-dark-mode .executiveDashboardsAppShell *,
+html.qb-dark-mode [class*="executiveDashboard"] *,
+html.qb-dark-mode [class*="ExecutiveDashboard"] * {
+  color: inherit !important;
+}
+
+/* ========== PRESERVE COLORS: KPIs and dashboard buttons (must win over all above) ========== */
+/* Quickbase uses data-test-widget-type="KPI" and KpiTitle / huey-* classes */
+html.qb-dark-mode [data-test-widget-type="KPI"],
+html.qb-dark-mode [data-test-widget-type="KPI"] *,
+html.qb-dark-mode [data-test-widget-type="KPI"] .KpiTitle,
+html.qb-dark-mode [data-test-widget-type="KPI"] [class*="KpiTitle"],
+html.qb-dark-mode [data-test-widget-type="KPI"] [class*="KpiValue"],
+html.qb-dark-mode [data-test-widget-type="KPI"] [class*="huey-"] {
+  background-color: revert !important;
+  background: revert !important;
+  color: revert !important;
+  border-color: revert !important;
+  border: revert !important;
+}
+
+/* Dashboard action / layout buttons (Operator Dashboard, Dig Work, Apply, etc.) */
+html.qb-dark-mode [data-test-id*="dashboardLayout"] a,
+html.qb-dark-mode [data-test-id*="dashboardLayout"] button,
+html.qb-dark-mode [data-test-id*="dashboardLayout"] [role="button"],
+html.qb-dark-mode [data-test-id*="dashboardLayout"] [class*="huey-"] a,
+html.qb-dark-mode [data-test-id*="dashboardLayout"] [class*="huey-"] button,
+html.qb-dark-mode .executiveDashboardsAppShell [data-test-widget-type="KPI"],
+html.qb-dark-mode .executiveDashboardsAppShell [data-test-widget-type="KPI"] *,
+html.qb-dark-mode [class*="executiveDashboard"] [data-test-widget-type="KPI"],
+html.qb-dark-mode [class*="executiveDashboard"] [data-test-widget-type="KPI"] * {
+  background-color: revert !important;
+  background: revert !important;
+  color: revert !important;
+  border-color: revert !important;
+}
+
+/* ========== BENCHMARK/DARK READER RULE: never override inline colors ========== */
+/* In Benchmark (Dark Reader), only elements WITHOUT inline background/color get themed. */
+/* So in main content, leave any element that has inline background or color alone. */
+html.qb-dark-mode #mainBodyDiv [style*="background-color"],
+html.qb-dark-mode #mainBodyDiv [style*="background:"],
+html.qb-dark-mode #sbserver-content [style*="background-color"],
+html.qb-dark-mode #sbserver-content [style*="background:"] {
+  background-color: revert !important;
+  background: revert !important;
+}
+
+html.qb-dark-mode #mainBodyDiv [style*="color"],
+html.qb-dark-mode #sbserver-content [style*="color"] {
+  color: revert !important;
+}
+
+/* Buttons/links with inline background or color in main content – keep app colors */
+html.qb-dark-mode #mainBodyDiv a[style*="background"],
+html.qb-dark-mode #mainBodyDiv a[style*="color"],
+html.qb-dark-mode #mainBodyDiv button[style*="background"],
+html.qb-dark-mode #mainBodyDiv button[style*="color"],
+html.qb-dark-mode #mainBodyDiv [role="button"][style*="background"],
+html.qb-dark-mode #mainBodyDiv [role="button"][style*="color"] {
+  background-color: revert !important;
+  background: revert !important;
+  color: revert !important;
+  border-color: revert !important;
+}

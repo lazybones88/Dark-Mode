@@ -1,0 +1,158 @@
+{
+   "add_site_to_list": {
+      "message": "Add site to list"
+   },
+   "appDesc": {
+      "message": "Dark mode for Quickbase. Based on Benchmark; Tables section in the sidebar is themed to match."
+   },
+   "appName": {
+      "message": "Quickbase Dark Mode"
+   },
+   "automation": {
+      "message": "Automation"
+   },
+   "brightness": {
+      "message": "Brightness"
+   },
+   "change_browser_theme": {
+      "message": "Change the browser theme"
+   },
+   "contrast": {
+      "message": "Contrast"
+   },
+   "custom_browser_theme_off": {
+      "message": "Default"
+   },
+   "custom_browser_theme_on": {
+      "message": "Custom"
+   },
+   "dark": {
+      "message": "Dark"
+   },
+   "donate": {
+      "message": "Donate"
+   },
+   "engine_dynamic": {
+      "message": "Dynamic"
+   },
+   "engine_filter": {
+      "message": "Filter"
+   },
+   "engine_filter_plus": {
+      "message": "Filter+"
+   },
+   "engine_static": {
+      "message": "Static"
+   },
+   "filter": {
+      "message": "Filter"
+   },
+   "grayscale": {
+      "message": "Grayscale"
+   },
+   "help": {
+      "message": "Help"
+   },
+   "invert_listed_only": {
+      "message": "Invert listed only"
+   },
+   "latitude": {
+      "message": "Latitude"
+   },
+   "light": {
+      "message": "Light"
+   },
+   "loading_please_wait": {
+      "message": "Loading, please wait"
+   },
+   "longitude": {
+      "message": "Longitude"
+   },
+   "mode": {
+      "message": "Mode"
+   },
+   "more": {
+      "message": "More"
+   },
+   "news": {
+      "message": "News"
+   },
+   "not_invert_listed": {
+      "message": "Not invert listed"
+   },
+   "off": {
+      "message": "Off"
+   },
+   "on": {
+      "message": "On"
+   },
+   "only_for": {
+      "message": "Only for"
+   },
+   "only_for_description": {
+      "message": "Apply settings to current website only"
+   },
+   "open_dev_tools": {
+      "message": "Dev tools"
+   },
+   "page_in_dark_list": {
+      "message": "This site is in global\nDark List"
+   },
+   "page_protected": {
+      "message": "This page is protected\nby browser"
+   },
+   "privacy": {
+      "message": "Privacy"
+   },
+   "read_more": {
+      "message": "Read more"
+   },
+   "select_font": {
+      "message": "Select a font"
+   },
+   "sepia": {
+      "message": "Sepia"
+   },
+   "set_active_hours": {
+      "message": "Set active hours"
+   },
+   "set_location": {
+      "message": "Activate after sunset at location"
+   },
+   "setup_add_site_hotkey": {
+      "message": "Setup a hotkey for adding site"
+   },
+   "setup_hotkey_toggle_extension": {
+      "message": "Enable/Disable extension"
+   },
+   "setup_hotkey_toggle_site": {
+      "message": "Change mode on current site"
+   },
+   "site_list": {
+      "message": "Site list"
+   },
+   "storeDesc": {
+      "message": "Quickbase Dark Mode – Dark theme for Quickbase (based on Benchmark). The Tables section in the sidebar is themed to match. Toggle with Alt+Shift+D."
+   },
+   "system_dark_mode": {
+      "message": "Use system color scheme"
+   },
+   "system_dark_mode_description": {
+      "message": "Activate when system dark mode is on"
+   },
+   "text_stroke": {
+      "message": "Text stroke"
+   },
+   "theme_generation_mode": {
+      "message": "Theme generation mode"
+   },
+   "toggle_current_site": {
+      "message": "Toggle current site"
+   },
+   "toggle_extension": {
+      "message": "Toggle extension"
+   },
+   "try_experimental_theme_engines": {
+      "message": "Try out **experimental** theme engines:\n**Filter+** preserves colors saturation, uses GPU\n**Static theme** generates a simple fast theme\n**Dynamic theme** analyzes colors and images"
+   }
+}

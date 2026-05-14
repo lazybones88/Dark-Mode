@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quickbase Dark Mode</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="toggle-row">
+      <button type="button" class="toggle-btn active" data-value="on">On</button>
+      <button type="button" class="toggle-btn" data-value="off">Off</button>
+    </div>
+    <p class="shortcut-hint">Toggle: Alt+Shift+D</p>
+    <button type="button" class="site-toggle" id="siteToggle">
+      <span class="check" id="siteCheck">&#10003;</span>
+      <span class="site-domain" id="siteDomain">&#8212;</span>
+    </button>
+    <p class="site-hint">Toggle dark mode for current site</p>
+    <div class="controls">
+      <div class="control-group">
+        <label>Brightness</label>
+        <input type="range" id="brightness" class="slider" min="50" max="150" value="100" step="5">
+        <span class="slider-value" data-for="brightness">100%</span>
+      </div>
+      <div class="control-group">
+        <label>Contrast</label>
+        <input type="range" id="contrast" class="slider" min="50" max="150" value="100" step="5">
+        <span class="slider-value" data-for="contrast">100%</span>
+      </div>
+      <div class="control-group">
+        <label>Sepia</label>
+        <input type="range" id="sepia" class="slider" min="0" max="100" value="0" step="5">
+        <span class="slider-value" data-for="sepia">0%</span>
+      </div>
+      <div class="control-group">
+        <label>Grayscale</label>
+        <input type="range" id="grayscale" class="slider" min="0" max="100" value="0" step="5">
+        <span class="slider-value" data-for="grayscale">0%</span>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

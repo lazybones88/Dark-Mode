@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Quickbase Dark Mode",
+  "version": "1.0.0",
+  "description": "Turns Quickbase pages into dark mode with brightness, contrast, sepia and grayscale controls.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["*://*.quickbase.com/*", "*://*.QUICKBASE.COM/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.quickbase.com/*", "*://*.QUICKBASE.COM/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "css": ["content.css"]
+    }
+  ],
+  "commands": {
+    "toggle-extension": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "Toggle extension on/off"
+    }
+  }
+}

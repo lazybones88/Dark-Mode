@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quickbase Dark Mode</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <!-- On/Off Toggle -->
+    <div class="toggle-row">
+      <button type="button" class="toggle-btn active" data-value="on">On</button>
+      <button type="button" class="toggle-btn" data-value="off">Off</button>
+    </div>
+    <p class="shortcut-hint">Toggle extension Alt+Shift+D</p>
+
+    <!-- Site-specific -->
+    <button type="button" class="site-toggle" id="siteToggle">
+      <span class="check" id="siteCheck">✔</span>
+      <span class="site-domain" id="siteDomain">—</span>
+    </button>
+    <p class="site-hint">Change mode on current site</p>
+
+    <!-- Sliders -->
+    <div class="controls">
+      <div class="control-group">
+        <label>Brightness</label>
+        <div class="slider-row">
+          <button type="button" class="slider-btn minus" data-control="brightness">−</button>
+          <input type="range" id="brightness" class="slider" min="50" max="150" value="100" step="5">
+          <button type="button" class="slider-btn plus" data-control="brightness">+</button>
+        </div>
+        <span class="slider-value" data-for="brightness">off</span>
+      </div>
+      <div class="control-group">
+        <label>Contrast</label>
+        <div class="slider-row">
+          <button type="button" class="slider-btn minus" data-control="contrast">−</button>
+          <input type="range" id="contrast" class="slider" min="50" max="150" value="100" step="5">
+          <button type="button" class="slider-btn plus" data-control="contrast">+</button>
+        </div>
+        <span class="slider-value" data-for="contrast">off</span>
+      </div>
+      <div class="control-group">
+        <label>Sepia</label>
+        <div class="slider-row">
+          <button type="button" class="slider-btn minus" data-control="sepia">−</button>
+          <input type="range" id="sepia" class="slider" min="0" max="100" value="0" step="5">
+          <button type="button" class="slider-btn plus" data-control="sepia">+</button>
+        </div>
+        <span class="slider-value" data-for="sepia">off</span>
+      </div>
+      <div class="control-group">
+        <label>Grayscale</label>
+        <div class="slider-row">
+          <button type="button" class="slider-btn minus" data-control="grayscale">−</button>
+          <input type="range" id="grayscale" class="slider" min="0" max="100" value="0" step="5">
+          <button type="button" class="slider-btn plus" data-control="grayscale">+</button>
+        </div>
+        <span class="slider-value" data-for="grayscale">off</span>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <button type="button" class="footer-btn" id="subscriptionBtn">📅 Subscription</button>
+      <button type="button" class="footer-btn" id="supportBtn">? Support</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
